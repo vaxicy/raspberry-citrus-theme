@@ -95,10 +95,19 @@
     ]
   },
   "screenshot": {
-    "source": "C:/path/to/installed-screenshot.png",
-    "size": [1080, 643],
-    "redactions": [],
-    "avatar_row_fill": null,
+    "source": "C:/Users/16704/AppData/Local/CodeBuddyExtension/Data/29778d92-91e1-4369-8953-0334b572f040/VSCode/29778d92-91e1-4369-8953-0334b572f040/history/6cfb7f1180b01726ebbfa63c1a1ebb5b/a3bd5688444547ec8c319bce5b6438f5/assets/image.0c218747f6.png",
+    "size": [1080, 644],
+    "redactions": [
+      {"rect": [840, 0, 970, 30], "fill": "frame"},
+      {"line": [840, 31, 970, 31], "fill_pixel": [400, 31]},
+      {"rect": [745, 36, 1055, 64], "fill": "toolbar"},
+      {"rect": [32, 66, 620, 95], "fill": "toolbar"}
+    ],
+    "avatar_row_fill": {
+      "source_x": 1060,
+      "y_range": [108, 144],
+      "target_x_range": [1020, 1050]
+    },
     "output_size": [1280, 800],
     "fit": "stretch"
   },
