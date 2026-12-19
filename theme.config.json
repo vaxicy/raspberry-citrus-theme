@@ -24,7 +24,7 @@
         "omnibox_background": [255, 255, 255],
         "omnibox_text": [58, 30, 38],
         "ntp_background": [237, 244, 216],
-        "ntp_text": [188, 47, 89],
+        "ntp_text": [138, 29, 62],
         "ntp_link": [110, 29, 56],
         "ntp_header": [235, 178, 53],
         "button_background": [235, 178, 53],
@@ -44,7 +44,7 @@
     {"name": "Lemon", "hex": "#EBB235", "role": "Buttons", "ink": "#3A1E26"},
     {"name": "Lime", "hex": "#BEB852", "role": "Secondary", "ink": "#3A1E26"},
     {"name": "Vanilla", "hex": "#EDE3D0", "role": "Accent", "ink": "#3A1E26"},
-    {"name": "Pastel Green", "hex": "#EDF4D8", "role": "New Tab page", "ink": "#BC2F59"}
+    {"name": "Pastel Green", "hex": "#EDF4D8", "role": "New Tab page", "ink": "#8A1D3E"}
   ],
   "logo": {
     "selected": "06",
