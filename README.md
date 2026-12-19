@@ -4,7 +4,7 @@
 
 <h1 align="center">Raspberry Citrus Theme</h1>
 
-<p align="center">A playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a cream New Tab Page.</p>
+<p align="center">A playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/manifest-v3-333333" alt="Manifest V3">
@@ -19,7 +19,7 @@
 
 ## Overview
 
-Raspberry Citrus is a bright fruit-stand palette: raspberry red anchors the window, pink grapefruit softens the toolbar, and lemon and lime add sorbet accents on a cream page.
+Raspberry Citrus is a bright fruit-stand palette: raspberry red anchors the window, pink grapefruit softens the toolbar, and lemon and lime add sorbet accents on a pastel green page.
 
 ## Design Concept
 
@@ -47,7 +47,7 @@ Raspberry Citrus is a bright fruit-stand palette: raspberry red anchors the wind
 
 ## Store listing copy
 
-> Raspberry Citrus is a playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a cream New Tab Page. Deep berry ink keeps tabs, bookmarks and icons readable, with lemon and lime accents. Solid colors only, no wallpaper.
+> Raspberry Citrus is a playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page. Deep berry ink keeps tabs, bookmarks and icons readable, with lemon and lime accents. Solid colors only, no wallpaper.
 
 ## Project structure
 

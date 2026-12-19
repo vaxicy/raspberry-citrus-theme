@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "version": "1.0.0",
   "name": "Raspberry Citrus Theme",
-  "description": "A playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a cream New Tab Page.",
+  "description": "A playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page.",
   "icons": {
     "128": "logo/logo.png"
   },
@@ -64,9 +64,9 @@
         38
       ],
       "ntp_background": [
-        245,
-        243,
-        238
+        237,
+        244,
+        216
       ],
       "ntp_text": [
         188,
