@@ -1,0 +1,125 @@
+{
+  "slug": "raspberry-citrus-theme",
+  "name": "Raspberry Citrus Theme",
+  "version": "1.0.0",
+  "description": "A playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a cream New Tab Page.",
+  "store_description": "Raspberry Citrus is a playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a cream New Tab Page. Deep berry ink keeps tabs, bookmarks and icons readable, with lemon and lime accents. Solid colors only, no wallpaper.",
+  "overview": "Raspberry Citrus is a bright fruit-stand palette: raspberry red anchors the window, pink grapefruit softens the toolbar, and lemon and lime add sorbet accents on a cream page.",
+  "github": {
+    "slug": "vaxicy/raspberry-citrus-theme",
+    "description": "A playful fruit-sorbet Chrome theme with raspberry, pink grapefruit, lemon, lime and cream."
+  },
+  "manifest": {
+    "theme": {
+      "colors": {
+        "frame": [188, 47, 89],
+        "frame_inactive": [154, 55, 92],
+        "toolbar": [213, 113, 135],
+        "tab_text": [245, 243, 238],
+        "tab_background_text": [245, 243, 238],
+        "tab_background_text_inactive": [237, 227, 208],
+        "bookmark_text": [58, 30, 38],
+        "toolbar_text": [58, 30, 38],
+        "toolbar_button_icon": [58, 30, 38],
+        "omnibox_background": [255, 255, 255],
+        "omnibox_text": [58, 30, 38],
+        "ntp_background": [245, 243, 238],
+        "ntp_text": [188, 47, 89],
+        "ntp_link": [110, 29, 56],
+        "ntp_header": [235, 178, 53],
+        "button_background": [235, 178, 53],
+        "button_background_secondary": [190, 184, 82]
+      },
+      "properties": {
+        "ntp_logo_alternate": 1,
+        "ntp_single_row_shortcuts": true
+      },
+      "color_scheme": "light",
+      "default_color_scheme": "light"
+    }
+  },
+  "palette": [
+    {"name": "Raspberry", "hex": "#BC2F59", "role": "Frame", "ink": "#F5F3EE"},
+    {"name": "Pink Grapefruit", "hex": "#D57187", "role": "Toolbar", "ink": "#3A1E26"},
+    {"name": "Lemon", "hex": "#EBB235", "role": "Buttons", "ink": "#3A1E26"},
+    {"name": "Lime", "hex": "#BEB852", "role": "Secondary", "ink": "#3A1E26"},
+    {"name": "Vanilla", "hex": "#EDE3D0", "role": "Accent", "ink": "#3A1E26"},
+    {"name": "Cream", "hex": "#F5F3EE", "role": "New Tab page", "ink": "#BC2F59"}
+  ],
+  "logo": {
+    "selected": "01",
+    "tokens": {
+      "lemon": "#EBB235",
+      "lime": "#BEB852",
+      "vanilla": "#EDE3D0",
+      "page": "#F5F3EE",
+      "ink": "#3A1E26"
+    },
+    "candidates": [
+      {
+        "id": "01",
+        "name": "citrus-slice",
+        "description": "A lemon disc with a raspberry citrus slice",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><circle cx='128' cy='128' r='96' fill='{lemon}'/><circle cx='128' cy='128' r='70' fill='{page}'/><path d='M128 128 L128 58 A70 70 0 0 1 188 88 Z' fill='{frame}'/><path d='M128 128 L188 88 A70 70 0 0 1 188 168 Z' fill='{toolbar}'/><path d='M128 128 L188 168 A70 70 0 0 1 128 198 Z' fill='{lime}'/><circle cx='128' cy='128' r='14' fill='{frame}'/></svg>"
+      },
+      {
+        "id": "02",
+        "name": "berry-trio",
+        "description": "Three raspberry berries on a lime disc",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><circle cx='128' cy='128' r='96' fill='{lime}'/><circle cx='102' cy='100' r='34' fill='{frame}'/><circle cx='158' cy='112' r='28' fill='{toolbar}'/><circle cx='124' cy='166' r='30' fill='{frame}'/><path d='M102 66 q18 -18 36 0 q-18 8 -36 0 Z' fill='{lemon}'/></svg>"
+      },
+      {
+        "id": "03",
+        "name": "sorbet-bars",
+        "description": "Three stacked sorbet bands on cream",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><rect x='52' y='52' width='152' height='152' rx='14' fill='{page}'/><rect x='64' y='70' width='128' height='30' rx='8' fill='{frame}'/><rect x='64' y='112' width='128' height='30' rx='8' fill='{toolbar}'/><rect x='64' y='154' width='128' height='30' rx='8' fill='{lemon}'/></svg>"
+      },
+      {
+        "id": "04",
+        "name": "grapefruit-fan",
+        "description": "A grapefruit fan with lime and cream segments",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><circle cx='128' cy='128' r='96' fill='{toolbar}'/><path d='M128 128 L128 42 A86 86 0 0 1 198 76 Z' fill='{lemon}'/><path d='M128 128 L198 76 A86 86 0 0 1 198 180 Z' fill='{page}'/><path d='M128 128 L198 180 A86 86 0 0 1 128 214 Z' fill='{lime}'/><circle cx='128' cy='128' r='12' fill='{frame}'/></svg>"
+      },
+      {
+        "id": "05",
+        "name": "citrus-drop",
+        "description": "A raspberry drop on a lemon disc",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><circle cx='128' cy='128' r='96' fill='{lemon}'/><path d='M128 58 C176 112 186 142 168 176 C148 210 108 210 88 176 C70 142 80 112 128 58 Z' fill='{frame}'/><path d='M128 92 C152 130 158 150 146 170 C134 190 116 190 104 170 C94 150 104 130 128 92 Z' fill='{toolbar}'/></svg>"
+      },
+      {
+        "id": "06",
+        "name": "fruit-sorbet",
+        "description": "A lime disc with lemon centre and raspberry dot",
+        "svg": "<svg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 256 256'><circle cx='128' cy='128' r='96' fill='{lime}'/><circle cx='128' cy='128' r='62' fill='{lemon}'/><circle cx='128' cy='128' r='30' fill='{frame}'/><circle cx='176' cy='80' r='16' fill='{page}'/></svg>"
+      }
+    ]
+  },
+  "screenshot": {
+    "source": "C:/path/to/installed-screenshot.png",
+    "size": [1080, 643],
+    "redactions": [],
+    "avatar_row_fill": null,
+    "output_size": [1280, 800],
+    "fit": "stretch"
+  },
+  "store_assets": {
+    "background": "#EAF0F4",
+    "intro_kicker": "A BRIGHT FRUIT MOMENT",
+    "intro_title": "Raspberry Citrus Theme",
+    "intro_subtitle": "Raspberry, pink grapefruit, lemon and lime on a cream page.",
+    "intro_footer": "Native Chrome interface · Solid colors · No wallpaper required",
+    "small": {
+      "title": "Raspberry Citrus",
+      "copy": "A bright fruit-sorbet browser.",
+      "kicker": "CHROME THEME"
+    },
+    "wide": {
+      "title": "Raspberry<br>Citrus",
+      "copy": "Raspberry frame. Pink grapefruit toolbar.<br>Lemon and lime accents.",
+      "kicker": "CHROME THEME"
+    }
+  },
+  "paths": {
+    "upload_zip": "D:/迅雷下载/vibe coding/raspberry-citrus-theme-1.0.0.zip"
+  }
+}

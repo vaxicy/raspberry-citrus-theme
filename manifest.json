@@ -1,0 +1,104 @@
+{
+  "manifest_version": 3,
+  "version": "1.0.0",
+  "name": "Raspberry Citrus Theme",
+  "description": "A playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a cream New Tab Page.",
+  "icons": {
+    "128": "logo/logo.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [
+        188,
+        47,
+        89
+      ],
+      "frame_inactive": [
+        154,
+        55,
+        92
+      ],
+      "toolbar": [
+        213,
+        113,
+        135
+      ],
+      "tab_text": [
+        245,
+        243,
+        238
+      ],
+      "tab_background_text": [
+        245,
+        243,
+        238
+      ],
+      "tab_background_text_inactive": [
+        237,
+        227,
+        208
+      ],
+      "bookmark_text": [
+        58,
+        30,
+        38
+      ],
+      "toolbar_text": [
+        58,
+        30,
+        38
+      ],
+      "toolbar_button_icon": [
+        58,
+        30,
+        38
+      ],
+      "omnibox_background": [
+        255,
+        255,
+        255
+      ],
+      "omnibox_text": [
+        58,
+        30,
+        38
+      ],
+      "ntp_background": [
+        245,
+        243,
+        238
+      ],
+      "ntp_text": [
+        188,
+        47,
+        89
+      ],
+      "ntp_link": [
+        110,
+        29,
+        56
+      ],
+      "ntp_header": [
+        235,
+        178,
+        53
+      ],
+      "button_background": [
+        235,
+        178,
+        53
+      ],
+      "button_background_secondary": [
+        190,
+        184,
+        82
+      ]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1,
+      "ntp_single_row_shortcuts": true
+    },
+    "color_scheme": "light",
+    "default_color_scheme": "light"
+  }
+}
