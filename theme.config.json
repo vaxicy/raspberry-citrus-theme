@@ -3,7 +3,7 @@
   "name": "Raspberry Citrus Theme",
   "version": "1.0.0",
   "description": "A playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page.",
-  "store_description": "Raspberry Citrus is a playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page. Deep berry ink keeps tabs, bookmarks and icons readable, with lemon and lime accents. Solid colors only, no wallpaper.",
+  "store_description": "Raspberry Citrus is a playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page. Deep green NTP ink keeps shortcuts readable, while dark chrome text covers tabs and icons. Lemon and lime accents. Solid colors only, no wallpaper.",
   "overview": "Raspberry Citrus is a bright fruit-stand palette: raspberry red anchors the window, pink grapefruit softens the toolbar, and lemon and lime add sorbet accents on a pastel green page.",
   "github": {
     "slug": "vaxicy/raspberry-citrus-theme",
@@ -24,8 +24,8 @@
         "omnibox_background": [255, 255, 255],
         "omnibox_text": [58, 30, 38],
         "ntp_background": [237, 244, 216],
-        "ntp_text": [138, 29, 62],
-        "ntp_link": [110, 29, 56],
+        "ntp_text": [90, 104, 48],
+        "ntp_link": [79, 92, 42],
         "ntp_header": [235, 178, 53],
         "button_background": [235, 178, 53],
         "button_background_secondary": [190, 184, 82]
@@ -44,7 +44,7 @@
     {"name": "Lemon", "hex": "#EBB235", "role": "Buttons", "ink": "#3A1E26"},
     {"name": "Lime", "hex": "#BEB852", "role": "Secondary", "ink": "#3A1E26"},
     {"name": "Vanilla", "hex": "#EDE3D0", "role": "Accent", "ink": "#3A1E26"},
-    {"name": "Pastel Green", "hex": "#EDF4D8", "role": "New Tab page", "ink": "#8A1D3E"}
+    {"name": "Pastel Green", "hex": "#EDF4D8", "role": "New Tab page", "ink": "#5A6830"}
   ],
   "logo": {
     "selected": "06",

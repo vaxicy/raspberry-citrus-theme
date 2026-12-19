@@ -47,7 +47,7 @@ Raspberry Citrus is a bright fruit-stand palette: raspberry red anchors the wind
 
 ## Store listing copy
 
-> Raspberry Citrus is a playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page. Deep berry ink keeps tabs, bookmarks and icons readable, with lemon and lime accents. Solid colors only, no wallpaper.
+> Raspberry Citrus is a playful fruit-sorbet Chrome theme with a raspberry frame, a pink-grapefruit toolbar and a pastel green New Tab Page. Deep green NTP ink keeps shortcuts readable, while dark chrome text covers tabs and icons. Lemon and lime accents. Solid colors only, no wallpaper.
 
 ## Project structure
 
