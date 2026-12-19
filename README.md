@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/vaxicy/raspberry-citrus-theme/main/store-assets/promo/1400x560.png?v=2" alt="Raspberry Citrus Theme promo" width="700">
+  <img src="https://raw.githubusercontent.com/vaxicy/raspberry-citrus-theme/main/store-assets/promo/1400x560.png?v=3" alt="Raspberry Citrus Theme promo" width="700">
 </p>
 
 ## Overview
@@ -56,7 +56,7 @@ Four choices hold it together:
 
 | Browser | Introduction |
 |:-:|:-:|
-| <img src="https://raw.githubusercontent.com/vaxicy/raspberry-citrus-theme/main/store-assets/screenshots/en/screenshot-1-browser.png?v=2" width="420" alt="Raspberry Citrus new tab"> | <img src="https://raw.githubusercontent.com/vaxicy/raspberry-citrus-theme/main/store-assets/screenshots/en/screenshot-2-introduction.png?v=2" width="420" alt="Raspberry Citrus palette"> |
+| <img src="https://raw.githubusercontent.com/vaxicy/raspberry-citrus-theme/main/store-assets/screenshots/en/screenshot-1-browser.png?v=3" width="420" alt="Raspberry Citrus new tab"> | <img src="https://raw.githubusercontent.com/vaxicy/raspberry-citrus-theme/main/store-assets/screenshots/en/screenshot-2-introduction.png?v=3" width="420" alt="Raspberry Citrus palette"> |
 
 The first screenshot is the real installed Chrome window. Personal bookmarks, extension icons, the profile avatar and the second tab are covered with matching colours; the browser frame, native new-tab layout, window controls, AI cards and the Google wordmark stay untouched.
 
